@@ -2,14 +2,20 @@
 
 ## 1. Cómo correr el proyecto
 
-### 1.1 Instalación de dependencias
+### 1.1 Clonar el repositorio
+Ejecutar en git bash para clonar el repositorio
+```
+git clone https://github.com/JeanPierreTB/Cat-logo-con-API.git
+````
+
+### 1.2 Instalación de dependencias
 Ejecutar el siguiente comando en la raíz del proyecto para instalar todas las dependencias necesarias:
 
 ```bash
 npm install
 ```
 
-### 1.2 Ejecutar el proyecto
+### 1.3 Ejecutar el proyecto
 Una vez finalizada la instalación, ejecutar en consola el siguiente comando para iniciar el entorno de desarrollo:
 
 ```bash
